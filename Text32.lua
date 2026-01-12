@@ -177,8 +177,8 @@ createRow({
 
 -- Triángulo
 createRow({
-    { name = "Cubo triángulo", pos = Vector3.new(867, 72, -593), color = Color3.fromRGB(128, 0, 128) },
-    { name = "Puerta triángulo", pos = Vector3.new(323, 2, 91), color = Color3.fromRGB(128, 0, 128) }
+    { name = "triángulo", pos = Vector3.new(867, 72, -593), color = Color3.fromRGB(128, 0, 128) },
+    { name = "usar triángulo", pos = Vector3.new(323, 2, 91), color = Color3.fromRGB(128, 0, 128) }
 })
 
 -- Azul oscuro
